@@ -5,7 +5,7 @@ $pass = $_POST['pass'];
 // Хешируем пароль
 $pass = md5($pass . "ghjsfkld2345");
 
-// Подключаемся к базе данных
+// Подключаемся к базе данных 000000
 $myspl = new mysqli('localhost', '047582029_diplom', 'Diplom_41', 'j38202257_diplom');
 
 // Проверяем соединение
@@ -44,4 +44,5 @@ if ($otdel === 'Техническая поддержка') {
     header("Location: menu.php");
 }
 exit();
+
 ?>
